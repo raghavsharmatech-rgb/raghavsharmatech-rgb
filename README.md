@@ -20,6 +20,8 @@ Before AI, I spent 5+ years shipping **Java, Spring Boot and microservices** (In
 
 ### Featured projects
 
+**[java-agent-guardrails](https://github.com/raghavsharmatech-rgb/java-agent-guardrails)** — backend patterns applied to LLM agents, in zero-dependency Java 21: model fallback (circuit breaker), token budgets, structured output with a repair loop, idempotent tool calls keyed by the harness, per-agent tool permissions, human approval for irreversible actions, traces and evals. 23 tests, CI on every push.
+
 **[agent-evals](https://github.com/raghavsharmatech-rgb/agent-evals)** — a small evaluation harness for LLM agents in pure Python.
 Runs an agent over a golden dataset, scores answers with deterministic checks and an optional LLM judge, records traces per step, and fails the run when quality drops.
 
